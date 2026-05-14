@@ -4,6 +4,19 @@ A single-page interactive dashboard for a **Smart Agriculture Wireless Sensor Ne
 
 ---
 
+## 📸 Cuplikan Antarmuka (Screenshots)
+
+### 1. Header, Tampilan Utama & Summary Cards
+![Header & Summary Cards](./public/screenshots/dashboard_full.png)
+
+### 2. Status Lahan & Tren Telemetri 24 Jam
+![Status Lahan & Tren Telemetri](./public/screenshots/dashboard_middle.png)
+
+### 3. Tabel Detail Sensor Node & Indikator Baterai
+![Tabel Detail Node](./public/screenshots/dashboard_bottom.png)
+
+---
+
 ## 👥 Tim Pengembang (Authors)
 
 | Nama | NIM |
